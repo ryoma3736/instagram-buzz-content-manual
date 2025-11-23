@@ -1,0 +1,25 @@
+# Backlog
+
+Miyabi-powered backlog management project.
+
+## Setup
+
+```bash
+# Install dependencies
+npm install
+
+# Check status
+npx miyabi status
+
+# Run autonomous agent
+npx miyabi auto
+```
+
+## Commands
+
+| Command | Description |
+|---------|-------------|
+| `npx miyabi status` | Check project status |
+| `npx miyabi agent` | Agent execution |
+| `npx miyabi auto` | Full autonomous mode |
+| `npx miyabi todos` | TODO detection |
